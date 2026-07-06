@@ -1,20 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" width="200" height="60">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 27 27" width="27" height="27">
   <defs>
-    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#D4AF37;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#F5D76E;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#D4AF37;stop-opacity:1" />
+    <linearGradient id="goldBgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FAD586;stop-opacity:1" />
+      <stop offset="25%" style="stop-color:#E8B84A;stop-opacity:1" />
+      <stop offset="65%" style="stop-color:#C9962E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B88226;stop-opacity:1" />
     </linearGradient>
-    <linearGradient id="goldGradientText" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#F5D76E;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#D4AF37;stop-opacity:1" />
-    </linearGradient>
+    <filter id="rfShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1" stdDeviation="1.5" flood-color="#7A5D1B" flood-opacity="0.5"/>
+    </filter>
   </defs>
-  <rect x="0" y="0" width="200" height="60" fill="none"/>
-  <g transform="translate(10, 40)">
-    <path d="M0,0 L15,-30 L30,0" fill="url(#goldGradient)" stroke="#B8860B" stroke-width="1"/>
-    <rect x="8" y="-8" width="14" height="8" fill="url(#goldGradient)" stroke="#B8860B" stroke-width="0.5"/>
+  <g filter="url(#rfShadow)">
+    <rect x="1.5" y="1.5" width="24" height="24" rx="4.5" ry="4.5" fill="url(#goldBgGradient)" stroke="#F5D26B" stroke-width="0.5"/>
   </g>
-  <text x="50" y="35" font-family="Georgia, serif" font-size="18" font-weight="bold" fill="url(#goldGradientText)">REGENT</text>
-  <text x="50" y="52" font-family="Georgia, serif" font-size="12" font-weight="normal" fill="url(#goldGradientText)">FAMILY FUND</text>
+  <text x="13.5" y="19" font-family="'Playfair Display', Georgia, serif" font-size="16" font-weight="normal" fill="white" text-anchor="middle" letter-spacing="-0.5">RF</text>
 </svg>
